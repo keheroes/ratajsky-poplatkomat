@@ -1,0 +1,35 @@
+@import '@fontsource-variable/mulish';
+@import 'tailwindcss';
+
+/* Barvy převzaté z webu městyse (obecrataje.cz) */
+@theme {
+  --font-sans: 'Mulish Variable', ui-sans-serif, system-ui, sans-serif;
+  --color-obec-red: #bc0000;
+  --color-obec-red-dark: #8f0000;
+  --color-obec-green: #007f54;
+  --color-obec-yellow: #ebe938;
+  --color-obec-bg: #eef1fb;
+}
+
+@layer base {
+  body {
+    @apply bg-obec-bg text-neutral-700 antialiased;
+  }
+  input[type='number']::-webkit-inner-spin-button,
+  input[type='number']::-webkit-outer-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+  }
+  input[type='number'] {
+    -moz-appearance: textfield;
+  }
+}
+
+@media print {
+  @page {
+    margin: 12mm;
+  }
+  body {
+    background: white;
+  }
+}

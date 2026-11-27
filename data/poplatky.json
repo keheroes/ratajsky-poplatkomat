@@ -1,0 +1,51 @@
+{
+  "$schema": "./poplatky.schema.json",
+  "rok": 2026,
+  "obec": {
+    "nazev": "Městys Rataje nad Sázavou",
+    "web": "https://www.obecrataje.cz/"
+  },
+  "platba": {
+    "cisloUctu": "163991558",
+    "kodBanky": "0300",
+    "prijemce": "Mestys Rataje nad Sazavou",
+    "zpravaBezDiakritiky": true
+  },
+  "splatnost": "2026-09-30",
+  "castiObce": [
+    { "nazev": "Rataje nad Sázavou", "zkratka": "Rataje", "prefixVS": "100" },
+    { "nazev": "Mirošovice", "zkratka": "Mirošovice", "prefixVS": "200" },
+    { "nazev": "Malovidy", "zkratka": "Malovidy", "prefixVS": "300" }
+  ],
+  "odpad": {
+    "sazbaZakladni": 1100,
+    "sazbaSnizena": 800,
+    "sazbaRekreacniObjekt": 1100,
+    "popisSlevy": "do 24 let a nad 65 let",
+    "koncovkaVS": "1340",
+    "zprava": "Odpad {rok} – {cast} {cislo}"
+  },
+  "pes": {
+    "sazbaPrvni": 100,
+    "sazbaDalsi": 150,
+    "koncovkaVS": "1341",
+    "zprava": "Pes {rok} – {cast} {cislo}"
+  },
+  "informace": [
+    {
+      "nadpis": "Sběrný dvůr",
+      "odstavce": [
+        "S platností od 1. 1. 2026 je uložení komunálního a velkoobjemového odpadu do kontejneru ve sběrném dvoře zpoplatněno.",
+        "100 Kč/m³ – pro občany mající trvalý pobyt nebo nemovitost v obci Rataje nad Sázavou, Mirošovice, Malovidy.",
+        "500 Kč/m³ – pro ostatní."
+      ]
+    },
+    {
+      "nadpis": "Poplatek z pobytu",
+      "odstavce": [
+        "Poplatek z pobytu na rok 2026 je ve výši 25 Kč na den.",
+        "Podrobnosti najdete na webu městyse v sekci Úřad – vyhlášky a zákony."
+      ]
+    }
+  ]
+}
